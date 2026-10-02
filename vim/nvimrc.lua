@@ -1,3 +1,6 @@
+-- Disable double clicking a tab opening an empty tab
+vim.keymap.set('n', '<2-LeftMouse>', '<Nop>', { silent = true })
+
 require('wincent.commandt').setup({
   -- always_show_dot_files = false,
   -- height = 15,
